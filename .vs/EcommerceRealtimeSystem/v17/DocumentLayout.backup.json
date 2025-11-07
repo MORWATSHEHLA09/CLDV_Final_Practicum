@@ -1,0 +1,338 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\azurefunctions\\processecommercedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\azurefunctions\\processecommercedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\services\\inmemoryorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\services\\inmemoryorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\models\\processedorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\models\\processedorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\models\\raworder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\models\\raworder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\services\\cosmosdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\services\\cosmosdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\loadtest\\eventhubloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\loadtest\\eventhubloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\services\\icosmosdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\services\\icosmosdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\models\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\models\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|c:\\users\\admin\\documents\\advanced diploma\\cloud development b\\ecommercerealtimesystem\\ecommercerealtimesystem\\views\\home\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6619239F-6407-40DD-9210-C689FCDD3DDB}|EcommerceRealtimeSystem\\EcommerceRealtimeSystem.csproj|solutionrelative:ecommercerealtimesystem\\views\\home\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Views\\Orders\\Details.cshtml",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Views\\Orders\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Views\\Orders\\Details.cshtml",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Views\\Orders\\Details.cshtml",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAqwJMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T18:57:39.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T18:33:34.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAqwJ4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:59:17.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Views\\Orders\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T16:12:57.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAqwGIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T18:50:20.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAqwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T14:22:20.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProcessEcommerceData.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\AzureFunctions\\ProcessEcommerceData.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\AzureFunctions\\ProcessEcommerceData.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\AzureFunctions\\ProcessEcommerceData.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\AzureFunctions\\ProcessEcommerceData.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAqwJIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:40:40.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InMemoryOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Services\\InMemoryOrderService.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Services\\InMemoryOrderService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Services\\InMemoryOrderService.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Services\\InMemoryOrderService.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAcwKcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:58:51.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Program.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Program.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwB0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:36:17.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Services\\IOrderService.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Services\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Services\\IOrderService.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Services\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:58:00.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\appsettings.json",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-06T17:36:12.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RawOrder.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Models\\RawOrder.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Models\\RawOrder.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Models\\RawOrder.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Models\\RawOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:08:40.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProcessedOrder.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Models\\ProcessedOrder.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Models\\ProcessedOrder.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Models\\ProcessedOrder.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Models\\ProcessedOrder.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA8wDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:10:31.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CosmosDbService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Services\\CosmosDbService.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Services\\CosmosDbService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Services\\CosmosDbService.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Services\\CosmosDbService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwJYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:39:54.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EventHubLoader.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\LoadTest\\EventHubLoader.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\LoadTest\\EventHubLoader.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\LoadTest\\EventHubLoader.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\LoadTest\\EventHubLoader.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAqwGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:41:27.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ICosmosDbService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Services\\ICosmosDbService.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Services\\ICosmosDbService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Services\\ICosmosDbService.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Services\\ICosmosDbService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:39:24.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Models\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Models\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Models\\DashboardViewModel.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Models\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:11:05.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Views\\Home\\Dashboard.cs",
+              "RelativeDocumentMoniker": "EcommerceRealtimeSystem\\Views\\Home\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\Advanced Diploma\\Cloud Development B\\EcommerceRealtimeSystem\\EcommerceRealtimeSystem\\Views\\Home\\Dashboard.cs",
+              "RelativeToolTip": "EcommerceRealtimeSystem\\Views\\Home\\Dashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:11:53.583Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

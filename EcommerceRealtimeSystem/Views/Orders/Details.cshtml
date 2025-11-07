@@ -1,0 +1,148 @@
+﻿@model ProcessedOrder
+@{
+    ViewData["Title"] = "Order Details";
+}
+
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1><i class="fas fa-file-invoice me-2"></i>Order Details</h1>
+        <div>
+            <a asp-action="Index" class="btn btn-outline-secondary me-2">
+                <i class="fas fa-arrow-left me-2"></i>Back to Orders
+            </a>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-outline-primary">
+                <i class="fas fa-tachometer-alt me-2"></i>Dashboard
+            </a>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0"><i class="fas fa-info-circle me-2"></i>Order Information</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <table class="table table-borderless">
+                                <tr>
+                                    <th width="40%">Order ID:</th>
+                                    <td><code>@Model.Id</code></td>
+                                </tr>
+                                <tr>
+                                    <th>Customer ID:</th>
+                                    <td>
+                                        <a asp-action="Customer" asp-route-customerId="@Model.CustomerId" class="text-decoration-none">
+                                            <i class="fas fa-user me-1"></i>@Model.CustomerId
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th>Product:</th>
+                                    <td>
+                                        <strong>@Model.ProductName</strong>
+                                        <br>
+                                        <small class="text-muted">ID: @Model.ProductId</small>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th>Category:</th>
+                                    <td>
+                                        <span class="badge bg-info">@Model.Category</span>
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="col-md-6">
+                            <table class="table table-borderless">
+                                <tr>
+                                    <th width="40%">Quantity:</th>
+                                    <td>
+                                        <span class="badge bg-secondary fs-6">@Model.Quantity</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th>Unit Price:</th>
+                                    <td>$@Model.UnitPrice.ToString("N2")</td>
+                                </tr>
+                                <tr>
+                                    <th>Total Amount:</th>
+                                    <td>$@Model.TotalAmount.ToString("N2")</td>
+                                </tr>
+                                <tr>
+                                    <th>Discount Applied:</th>
+                                    <td>
+                                        @if (Model.DiscountApplied > 0)
+                                        {
+                                            <span class="text-success">
+                                                <i class="fas fa-tag me-1"></i>$@Model.DiscountApplied.ToString("N2")
+                                            </span>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted">None</span>
+                                        }
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0"><i class="fas fa-receipt me-2"></i>Order Summary</h5>
+                </div>
+                <div class="card-body">
+                    <div class="text-center mb-4">
+                        <div class="h2 text-primary">$@Model.FinalAmount.ToString("N2")</div>
+                        <div class="text-muted">Final Amount</div>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-3 p-2 bg-light rounded">
+                        <span>Order Value:</span>
+                        <span class="fw-bold">@(Model.IsHighValue ? "High Value" : "Standard")</span>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-3 p-2 bg-light rounded">
+                        <span>Processing Time:</span>
+                        <span class="fw-bold">@Model.ProcessingTimeMs.ToString("N0") ms</span>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-3 p-2 bg-light rounded">
+                        <span>Order Date:</span>
+                        <span>@Model.OrderTimestamp.ToString("MMM dd, yyyy")</span>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center p-2 bg-light rounded">
+                        <span>Processed:</span>
+                        <span>@Model.ProcessedTimestamp.ToString("MMM dd, yyyy HH:mm")</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mt-4">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0"><i class="fas fa-cogs me-2"></i>Actions</h5>
+                </div>
+                <div class="card-body">
+                    <div class="d-grid gap-2">
+                        <a asp-action="Customer" asp-route-customerId="@Model.CustomerId" class="btn btn-outline-primary">
+                            <i class="fas fa-list me-2"></i>View Customer Orders
+                        </a>
+                        <form method="post" asp-action="Delete" asp-route-id="@Model.Id"
+                              onsubmit="return confirm('Are you sure you want to delete this order? This action cannot be undone.');">
+                            <button type="submit" class="btn btn-outline-danger w-100">
+                                <i class="fas fa-trash me-2"></i>Delete Order
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
